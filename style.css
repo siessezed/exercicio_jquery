@@ -1,0 +1,87 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f5f5f5;
+    padding: 20px;
+}
+
+form {
+    margin-bottom: 20px;
+}
+
+header {
+    background-color: #f9c0d3; /* rosa claro parecido com o Figma */
+    padding: 20px;
+    text-align: center;
+}
+
+p{
+    font-weight: bold;
+    color:#3b1f2b;
+}
+
+.container {
+    display: flex; /* organiza em linha */
+    gap: 50px; /* espaço entre input e lista */
+    align-items: flex-start; /* alinha pelo topo */
+}
+
+.input-area {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input[type="text"] {
+    border: 1px solid #d36ca6; /* borda rosa */
+    padding: 5px 10px;
+    border-radius: 5px;
+    outline: none;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: white;
+    margin: 0;
+}
+
+input, button {
+    display: block; /* faz cada elemento ocupar a linha inteira */
+    margin-bottom: 10px; /* espaçamento opcional entre os elementos */
+}
+
+button {
+    background-color: #f9c0d3;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+button:hover {
+    background-color: #e89abf; /* escurece um pouco ao passar o mouse */
+}
+
+#lista-tarefas {
+    list-style: decimal; /* remove números padrão do ol */
+    padding-left: 25px;
+    margin: 0;
+    margin-top: 0px;
+    font-weight: bold;
+    color: #3b1f2b;
+}
+
+
+#lista-tarefas li {
+    margin-bottom: 5px;
+    cursor: pointer;
+}
+
+#lista-tarefas li:hover {
+    background-color: #f0f0f0;
+}
+
+.concluida {
+    text-decoration: line-through;
+}
